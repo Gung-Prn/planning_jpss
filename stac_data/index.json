@@ -2,7 +2,7 @@
   "schema_version": 1,
   "source": "Vallaris STAC jpss_planning",
   "source_endpoint": "https://beta.vallarismaps.com/core/api/stac/1.0/jpss_planning/search",
-  "generated_at": "2026-12-08T11:07:14.422395Z",
+  "generated_at": "2026-12-09T11:50:14.209205Z",
   "crs": "OGC:CRS84",
   "axis_order": [
     "longitude",
